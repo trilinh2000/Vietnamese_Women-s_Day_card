@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>20/10 — Gửi người yêu thương</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #ffe0e6, #ffe8cc);
+    color: #333;
+  }
+
+  .card {
+    background: white;
+    max-width: 1000px;
+    margin: 20px auto;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .left {
+    flex: 1.1;
+    min-width: 400px;
+  }
+
+  .right {
+    flex: 0.9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .photo {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid #ffe0e6;
+    text-align: center;
+    background: #fff;
+  }
+
+  .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  input {
+    width: 90%;
+    margin-top: 15px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    text-align: center;
+  }
+
+  button {
+    margin-top: 10px;
+    padding: 12px;
+    width: 90%;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+
+  button:hover { opacity: 0.85; }
+
+  .btn1 { background: #ff7f8c; }
+  .btn2 { background: #7fb5ff; }
+  .btn3 { background: #4cd964; }
+
+  h1 {
+    color: #ff4d6d;
+    font-family: 'Brush Script MT', cursive;
+    font-weight: 400;
+    font-size: 38px;
+  }
+
+  h2 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .subtitle {
+    color: #888;
+    margin-bottom: 25px;
+  }
+
+  .highlight {
+    color: #ff4d6d;
+    font-style: italic;
+  }
+
+  .msg-box {
+    background: #fff8f9;
+    padding: 18px;
+    border-radius: 12px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    border-left: 4px solid #ffb6c1;
+  }
+
+  .mini-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .mini-card div {
+    background: #ffeef0;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .tip {
+    color:#ff4d6d;
+    font-size:13px;
+    margin-top:8px;
+  }
+
+  /* ✅ Giữ bố cục, ẩn hướng dẫn khi in PDF */
+  @media print {
+    body {
+      background: white !important;
+      -webkit-print-color-adjust: exact !important;
+      color-adjust: exact !important;
+      zoom: 0.9;
+    }
+
+    .card {
+      box-shadow: none !important;
+      border: 1px solid #eee;
+      page-break-inside: avoid;
+      margin: 0;
+      padding: 25px;
+      width: 100%;
+    }
+
+    button, input, .tip, footer {
+      display: none !important;
+    }
+
+    .photo, .photo img {
+      display: block !important;
+      visibility: visible !important;
+      opacity: 1 !important;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="left">
+      <div>
+        <p>💌 <b>Ngày 20/10</b> — <span class="highlight">Gửi lời yêu thương</span></p>
+        <h2>Chúc mừng 20/10</h2>
+        <h1>Ngọt ngào & ấm áp</h1>
+        <p class="subtitle">
+          Ngày đặc biệt để nói lời biết ơn và yêu thương — dành tặng em người đã làm cho cuộc sống mình rạng rỡ hơn mỗi ngày.
+        </p>
+      </div>
+      <div class="msg-box">
+        <b>Gửi tới</b>  
+        <div style="float:right;">20 tháng 10</div>
+        <h3>Người yêu dấu</h3>
+        <p>
+          Em là người khiến mỗi ngày của anh trở nên có ý nghĩa.  
+          Cảm ơn vì nụ cười, vì bao lần lặng lẽ ở bên — và vì cả những điều giản dị mà em trao tặng.  
+          Hôm nay anh chúc em luôn xinh, luôn hạnh phúc và mãi là người đặc biệt của anh.
+        </p>
+        <div class="mini-card">
+          <div>❤️ Vì nụ cười<br><small>Em cười là cả ngày tươi sáng.</small></div>
+          <div>🌸 Vì sự kiên nhẫn<br><small>Luôn bên cạnh khi mình cần nhất.</small></div>
+          <div>☕ Vì những điều nhỏ<br><small>Một tin nhắn, một ly trà — ấm lòng lắm.</small></div>
+          <div>💖 Vì tình yêu<br><small>Đan trọn vẹn, không toan tính.</small></div>
+        </div>
+        <p style="margin-top:15px; font-style:italic;">
+          “Gửi em — bông hoa đẹp trong mùa, người khiến trái tim này chẳng thể bình yên.”
+        </p>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="photo">
+        <img id="preview" src="https://i.imgur.com/ulKuzhC.jpeg" alt="Ảnh kỷ niệm">
+      </div>
+      <input type="text" id="name" placeholder="Nhập tên người nhận (ví dụ: Em yêu)">
+      <button class="btn1" onclick="applyName()">Áp dụng tên & tạo thiệp</button>
+      <button class="btn2" onclick="window.print()">In / Lưu PDF</button>
+      <button class="btn3" onclick="chooseImage()">Chọn ảnh kỷ niệm</button>
+      <input type="file" id="fileInput" accept="image/*" style="display:none;">
+      <p class="tip">💞 Thay ảnh, nhập tên rồi in ra nhé!</p>
+    </div>
+  </div>
+
+  <footer>© 2025 Gửi người yêu thương — Tạo bởi bạn với 💗</footer>
+
+  <script>
+    function applyName() {
+      let name = document.getElementById('name').value.trim();
+      if(name) {
+        document.querySelector('h3').textContent = name;
+        alert('💌 Đã áp dụng tên: ' + name + ' vào thiệp!');
+      } else {
+        alert('Vui lòng nhập tên người nhận nhé!');
+      }
+    }
+
+    function chooseImage() {
+      document.getElementById('fileInput').click();
+    }
+
+    document.getElementById('fileInput').addEventListener('change', function(e){
+      const file = e.target.files[0];
+      if(file){
+        const reader = new FileReader();
+        reader.onload = function(event){
+          document.getElementById('preview').src = event.target.result;
+        }
+        reader.readAsDataURL(file);
+      }
+    });
+  </script>
+</body>
+</html>
