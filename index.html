@@ -48,7 +48,7 @@
 
   .photo img {
     width: 100%;
-    height: 100%;
+    height: auto;
     object-fit: cover;
     display: block;
   }
@@ -141,7 +141,7 @@
     margin-top:8px;
   }
 
-  /* ✅ Giữ bố cục, ẩn hướng dẫn khi in PDF */
+  /* ✅ Giữ bố cục khi in PDF */
   @media print {
     body {
       background: white !important;
@@ -167,6 +167,47 @@
       display: block !important;
       visibility: visible !important;
       opacity: 1 !important;
+    }
+  }
+
+  /* 📱 Responsive cho điện thoại */
+  @media (max-width: 768px) {
+    .card {
+      flex-direction: column;
+      padding: 20px;
+      margin: 10px;
+      gap: 20px;
+    }
+
+    .left, .right {
+      min-width: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+
+    h2 {
+      font-size: 24px;
+    }
+
+    .mini-card {
+      grid-template-columns: 1fr;
+    }
+
+    .photo {
+      width: 100%;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    button, input {
+      width: 100%;
+    }
+
+    .msg-box {
+      text-align: left;
     }
   }
 </style>
